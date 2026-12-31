@@ -1,0 +1,8 @@
+{
+  "build": 11,
+  "version": "0.11",
+  "file": "astroclock-0.11.bin",
+  "size": 1150928,
+  "sha256": "eb325edc5ab145806782e97f91f38565e91ffe159ffed51cd12ad535c422efde",
+  "signature": "MEUCIBjwZDjQdjkbJPFUretLsWOTe5aSy4yrw2RVbDMGIR05AiEAtFDV0nbnElPk4UHKfFtobWm2uOjruC8y2HuxlFuKCYQ="
+}
