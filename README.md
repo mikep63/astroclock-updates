@@ -11,6 +11,9 @@ its previous version if a new one doesn't work.
 
 ## Versions
 
+**0.12** (December 31, 2026): The ZIP code page shows the code in use. Updates, forecasts and ZIP
+code lookups cope better with slow or dropped connections.
+
 **0.11** (December 31, 2026): The weather banner now shows the best part of the night, such as
 "Clear until 4 AM".
 
